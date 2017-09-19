@@ -55,16 +55,16 @@ GitHub pide usuario y contraseña cada vez que nos comunicamos con el servidor r
 
 **Resumen de comandos**
 
-_git init
-git status
-git add 
-git commit -m "first commit"
-git checkout (-b) rama
-git remote add origin https://github.com/gloaizaq/repositorio
-git remote remove origin
-git remote -v
-git config credential.helper store
-git push origin master
-git branch
-git log
-git pull origin master_
+_git init_
+_git status_
+_git add_
+_git commit -m "first commit"_
+_git checkout (-b) rama_
+_git remote add origin https://github.com/gloaizaq/repositorio_
+_git remote remove origin_
+_git remote -v_
+_git config credential.helper store_
+_git push origin master_
+_git branch_
+_git log_
+_git pull origin master_
